@@ -1,0 +1,22 @@
+{
+  "title": "Blora Cup",
+  "summary": "A fast arcade soccer game: Blora United (red) vs Pati Warriors (blue) in a 2:00 match on a striped pitch. Control the player nearest the ball (ring + arrow), pass with X, shoot with SPACE, sprint with SHIFT, aim with the mouse. Passing, pressing, shooting, stamina, a diving keeper, goal celebrations with confetti, crowd that jumps, and a full-time result.",
+  "files": [
+    {
+      "path": "screenshots/cover.jpg",
+      "sha256": "3649a97b52982bc6fc7f48ba6fcafc47d6270456708bb5715b92de1d82183c8c"
+    },
+    {
+      "path": "screenshots/fulltime.png",
+      "sha256": "ccfd4f96af5257f020f85fb74db2ee09afe17adc4f999f8b5ceb13e29cd4aedb"
+    },
+    {
+      "path": "screenshots/kickoff.png",
+      "sha256": "1177a1dc271fff783f63990ce3ae8aae70ee16ed78e5a8c2afbe0942db07cf58"
+    },
+    {
+      "path": "screenshots/play.jpg",
+      "sha256": "c0bbe83594312a36a92d075a65d7d95939fc1c5411186114f2d4b0519e0efba3"
+    }
+  ]
+}
